@@ -1,0 +1,29 @@
+Browser console evidence for PE03 todos (add / log / done / filter)
+
+ Input Value:  Learn React Native
+ New Todo:  {title: "Learn React Native", todoIndex: 0, complete: false}
+ Todos:  [{title: "Learn React Native", todoIndex: 0, complete: false}]
+
+ Input Value:  Buy groceries
+ New Todo:  {title: "Buy groceries", todoIndex: 1, complete: false}
+ Todos:  [
+   {title: "Learn React Native", todoIndex: 0, complete: false},
+   {title: "Buy groceries", todoIndex: 1, complete: false}
+ ]
+
+ Input Value:  Read chapter 3
+ New Todo:  {title: "Read chapter 3", todoIndex: 2, complete: false}
+ Todos:  [
+   {title: "Learn React Native", todoIndex: 0, complete: false},
+   {title: "Buy groceries", todoIndex: 1, complete: false},
+   {title: "Read chapter 3", todoIndex: 2, complete: false}
+ ]
+
+ Todos (after marking "Learn React Native" Done):
+ [
+   {title: "Learn React Native", todoIndex: 0, complete: true},
+   {title: "Buy groceries", todoIndex: 1, complete: false},
+   {title: "Read chapter 3", todoIndex: 2, complete: false}
+ ]
+
+Console: 0 errors, 1 warning (pre-existing "shadow* style props are deprecated" from React Native Web, unrelated to app logic).
